@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:1d4ed8,100:06b6d4&height=200&section=header&text=Minura%20De%20Silva&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Frontend%20Development%20%7C%20Full-Stack%20Apps%20%7C%20QA%20Automation&descAlignY=60&descSize=16" width="100%" alt="Minura DE Silva profile banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Minura+De+Silva+%F0%9F%91%8B;Frontend+developer+from+Sri+Lanka+%F0%9F%87%B1%F0%9F%87%B0;Building+useful+web+applications+%F0%9F%9A%80;Exploring+AI-powered+experiences+%F0%9F%A4%96;Testing+software+for+quality+and+reliability+%E2%9C%85" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Minura+DE+Silva+%F0%9F%91%8B;Frontend+developer+from+Sri+Lanka+%F0%9F%87%B1%F0%9F%87%B0;Building+useful+web+applications+%F0%9F%9A%80;Exploring+AI-powered+experiences+%F0%9F%A4%96;Testing+software+for+quality+and+reliability+%E2%9C%85" alt="Animated introduction" />
 
 <br />
 
