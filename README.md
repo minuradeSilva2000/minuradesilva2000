@@ -24,7 +24,7 @@
 
 ## 👨‍💻 About Me
 
-Hey there! I'm **Minura De Silva**, a developer from **Sri Lanka** who enjoys building web applications and exploring ways to make digital experiences more useful and reliable.
+Hey there! I'm **Minura DE Silva**, a developer from **Sri Lanka** who enjoys building web applications and exploring ways to make digital experiences more useful and reliable.
 
 - 🌐 Interested in **frontend and full-stack web development**
 - 🧪 Exploring **QA automation** with Cypress and Playwright
